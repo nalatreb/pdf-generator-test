@@ -1,0 +1,26 @@
+{
+  "name": "pdf-generator-sample",
+  "version": "1.0.0",
+  "description": "A sample PDF generator project using jsPDF library",
+  "main": "js/app.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server ."
+  },
+  "keywords": [
+    "pdf",
+    "generator",
+    "jspdf",
+    "javascript",
+    "browser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "jspdf": "^2.5.1"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  }
+}

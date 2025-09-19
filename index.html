@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Generator Sample - jsPDF</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PDF Generator Sample</h1>
+            <p>Generate various types of PDFs using jsPDF library</p>
+        </header>
+
+        <main>
+            <!-- Basic Text PDF -->
+            <section class="example-section">
+                <h2>Basic Text PDF</h2>
+                <div class="form-group">
+                    <label for="textInput">Enter text to include in PDF:</label>
+                    <textarea id="textInput" rows="4" placeholder="Enter your text here...">Hello World! This is a sample PDF generated using jsPDF library.</textarea>
+                </div>
+                <button onclick="generateTextPDF()">Generate Text PDF</button>
+            </section>
+
+            <!-- Form Data PDF -->
+            <section class="example-section">
+                <h2>Form Data PDF</h2>
+                <div class="form-group">
+                    <label for="userName">Name:</label>
+                    <input type="text" id="userName" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">Email:</label>
+                    <input type="email" id="userEmail" placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="userPhone">Phone:</label>
+                    <input type="tel" id="userPhone" placeholder="+1 234 567 8900">
+                </div>
+                <div class="form-group">
+                    <label for="userMessage">Message:</label>
+                    <textarea id="userMessage" rows="3" placeholder="Enter your message..."></textarea>
+                </div>
+                <button onclick="generateFormPDF()">Generate Form PDF</button>
+            </section>
+
+            <!-- Table PDF -->
+            <section class="example-section">
+                <h2>Table PDF</h2>
+                <p>Generate a PDF with sample data in table format:</p>
+                <button onclick="generateTablePDF()">Generate Table PDF</button>
+            </section>
+
+            <!-- Invoice PDF -->
+            <section class="example-section">
+                <h2>Invoice PDF</h2>
+                <div class="form-group">
+                    <label for="invoiceNumber">Invoice Number:</label>
+                    <input type="text" id="invoiceNumber" value="INV-001" placeholder="INV-001">
+                </div>
+                <div class="form-group">
+                    <label for="clientName">Client Name:</label>
+                    <input type="text" id="clientName" placeholder="Client Company Name">
+                </div>
+                <div class="form-group">
+                    <label for="invoiceDate">Date:</label>
+                    <input type="date" id="invoiceDate">
+                </div>
+                <button onclick="generateInvoicePDF()">Generate Invoice PDF</button>
+            </section>
+
+            <!-- Multi-page PDF -->
+            <section class="example-section">
+                <h2>Multi-page PDF</h2>
+                <p>Generate a PDF with multiple pages and different content:</p>
+                <button onclick="generateMultiPagePDF()">Generate Multi-page PDF</button>
+            </section>
+
+            <!-- PDF with Shapes and Graphics -->
+            <section class="example-section">
+                <h2>Graphics PDF</h2>
+                <p>Generate a PDF with shapes, lines, and graphics:</p>
+                <button onclick="generateGraphicsPDF()">Generate Graphics PDF</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built with <a href="https://github.com/parallax/jsPDF" target="_blank">jsPDF</a></p>
+        </footer>
+    </div>
+
+    <!-- Include jsPDF from node_modules -->
+    <script src="node_modules/jspdf/dist/jspdf.umd.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
